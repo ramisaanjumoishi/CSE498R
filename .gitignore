@@ -16,31 +16,6 @@ venv/
 env/
 ENV/
 
-# Data files (large files)
-*.npy
-*.npz
-*.csv
-*.h5
-*.hdf5
-*.pkl
-*.pickle
-
-# Images (large)
-*.jpg
-*.jpeg
-*.png
-*.bmp
-*.tiff
-*.dcm
-*.nii
-*.nii.gz
-
-# Output folders (large)
-output/
-plots/
-reports/
-image_splits/
-clinical/
 
 # IDE
 .vscode/

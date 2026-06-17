@@ -1,0 +1,25 @@
+BDLungNet — Step 2 Dataset Report
+==================================================
+
+=== CT IMAGE PIPELINE ===
+Total images: 1933
+  Benign: 467 (24.2%)
+  Malignant: 1050 (54.3%)
+  Normal: 416 (21.5%)
+Train: 1353 | Val: 290 | Test: 290
+Image size after preprocessing: (224, 224) + 3 channels
+Label encoding: {np.str_('Benign'): 0, np.str_('Malignant'): 1, np.str_('Normal'): 2}
+Class weights: {np.str_('Benign'): np.float64(1.379204892966361), np.str_('Malignant'): np.float64(0.6136054421768707), np.str_('Normal'): np.float64(1.5498281786941581)}
+Status: COMPLETE ✓
+
+=== CLINICAL DATA PIPELINE ===
+Total rows after merge and clean: 6782
+Total ANN input features: 37
+Target: survived (1=Yes, 0=No)
+Class balance: Survived=4503 (66.4%), Died=2279
+Train: 4746 | Val: 1018 | Test: 1018
+Class weights: {np.int64(0): np.float64(1.4877742946708463), np.int64(1): np.float64(0.7530942557918121)}
+Status: COMPLETE ✓
+
+=== VERIFICATION ===
+All outputs valid: True

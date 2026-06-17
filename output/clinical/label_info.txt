@@ -1,0 +1,3 @@
+Label encoding:
+  1 = Survived
+  0 = Died

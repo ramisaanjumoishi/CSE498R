@@ -1,0 +1,37 @@
+age
+bmi
+tumor_size_mm
+gender_Female
+gender_Male
+smoking_status_Current_Smoker
+smoking_status_Former_Smoker
+smoking_status_Never_Smoked
+smoking_status_Passive_Smoker
+cancer_stage_Stage_I
+cancer_stage_Stage_II
+cancer_stage_Stage_III
+cancer_stage_Stage_IV
+family_history_No
+family_history_Yes
+hypertension_No
+hypertension_Unknown
+hypertension_Yes
+asthma_No
+asthma_Unknown
+asthma_Yes
+air_pollution_High
+air_pollution_Low
+air_pollution_Moderate
+air_pollution_Unknown
+biomass_fuel_use_No
+biomass_fuel_use_Unknown
+biomass_fuel_use_Yes
+factory_exposure_No
+factory_exposure_Unknown
+factory_exposure_Yes
+treatment_type_Chemotherapy
+treatment_type_Combined
+treatment_type_Palliative Care
+treatment_type_Radiation
+treatment_type_Surgery
+treatment_type_Targeted Therapy
