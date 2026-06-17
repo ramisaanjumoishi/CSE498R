@@ -1,0 +1,56 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+
+# Virtual environment
+lung_env/
+venv/
+env/
+ENV/
+
+# Data files (large files)
+*.npy
+*.npz
+*.csv
+*.h5
+*.hdf5
+*.pkl
+*.pickle
+
+# Images (large)
+*.jpg
+*.jpeg
+*.png
+*.bmp
+*.tiff
+*.dcm
+*.nii
+*.nii.gz
+
+# Output folders (large)
+output/
+plots/
+reports/
+image_splits/
+clinical/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# WSL specific
+/tmp/
