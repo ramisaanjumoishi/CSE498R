@@ -1,0 +1,81 @@
+{
+  "split": "test",
+  "n_samples": 750,
+  "class_labels": [
+    "Stage I",
+    "Stage II",
+    "Stage III",
+    "Stage IV"
+  ],
+  "accuracy": 0.25466666666666665,
+  "macro_avg": {
+    "precision": 0.1737396211467881,
+    "recall": 0.21973097276480202,
+    "f1_score": 0.1793499977123336
+  },
+  "weighted_avg": {
+    "precision": 0.18960743466837812,
+    "recall": 0.25466666666666665,
+    "f1_score": 0.20398502951089692
+  },
+  "per_class": {
+    "Stage I": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1_score": 0.0,
+      "support": 151.0
+    },
+    "Stage II": {
+      "precision": 0.2649164677804296,
+      "recall": 0.4889867841409692,
+      "f1_score": 0.34365325077399383,
+      "support": 227.0
+    },
+    "Stage III": {
+      "precision": 0.25357142857142856,
+      "recall": 0.3333333333333333,
+      "f1_score": 0.2880324543610548,
+      "support": 213.0
+    },
+    "Stage IV": {
+      "precision": 0.17647058823529413,
+      "recall": 0.05660377358490566,
+      "f1_score": 0.08571428571428572,
+      "support": 159.0
+    }
+  },
+  "confusion_matrix": {
+    "labels": [
+      "Stage I",
+      "Stage II",
+      "Stage III",
+      "Stage IV"
+    ],
+    "matrix": [
+      [
+        0,
+        88,
+        50,
+        13
+      ],
+      [
+        0,
+        111,
+        102,
+        14
+      ],
+      [
+        0,
+        127,
+        71,
+        15
+      ],
+      [
+        0,
+        93,
+        57,
+        9
+      ]
+    ]
+  }
+}
