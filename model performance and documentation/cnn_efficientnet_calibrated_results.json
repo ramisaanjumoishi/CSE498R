@@ -1,0 +1,55 @@
+{
+  "model": "efficientnet",
+  "calibration_boost_malignant": 2.9000000000000017,
+  "auc_ovr": 0.9561148056882217,
+  "confusion_matrix": [
+    [
+      53,
+      17,
+      0
+    ],
+    [
+      25,
+      132,
+      0
+    ],
+    [
+      0,
+      0,
+      63
+    ]
+  ],
+  "classification_report": {
+    "Benign": {
+      "precision": 0.6794871794871795,
+      "recall": 0.7571428571428571,
+      "f1-score": 0.7162162162162162,
+      "support": 70.0
+    },
+    "Malignant": {
+      "precision": 0.8859060402684564,
+      "recall": 0.8407643312101911,
+      "f1-score": 0.8627450980392157,
+      "support": 157.0
+    },
+    "Normal": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 63.0
+    },
+    "accuracy": 0.8551724137931035,
+    "macro avg": {
+      "precision": 0.8551310732518788,
+      "recall": 0.8659690627843494,
+      "f1-score": 0.8596537714184773,
+      "support": 290.0
+    },
+    "weighted avg": {
+      "precision": 0.8608667271939664,
+      "recall": 0.8551724137931035,
+      "f1-score": 0.8571935018182483,
+      "support": 290.0
+    }
+  }
+}

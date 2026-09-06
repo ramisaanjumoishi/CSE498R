@@ -1,0 +1,42 @@
+{
+  "model": "ensemble_wide_deep_res_mlp",
+  "blend_weight_wide_deep": 0.8500000000000001,
+  "auc": 0.7350839382940109,
+  "confusion_matrix": [
+    [
+      77,
+      39
+    ],
+    [
+      52,
+      100
+    ]
+  ],
+  "classification_report": {
+    "Died": {
+      "precision": 0.5968992248062015,
+      "recall": 0.6637931034482759,
+      "f1-score": 0.6285714285714286,
+      "support": 116.0
+    },
+    "Survived": {
+      "precision": 0.7194244604316546,
+      "recall": 0.6578947368421053,
+      "f1-score": 0.6872852233676976,
+      "support": 152.0
+    },
+    "accuracy": 0.6604477611940298,
+    "macro avg": {
+      "precision": 0.6581618426189281,
+      "recall": 0.6608439201451906,
+      "f1-score": 0.6579283259695631,
+      "support": 268.0
+    },
+    "weighted avg": {
+      "precision": 0.6663911494892942,
+      "recall": 0.6604477611940298,
+      "f1-score": 0.6618717897991632,
+      "support": 268.0
+    }
+  }
+}
